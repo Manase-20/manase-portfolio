@@ -5,11 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Portfolio Manase Josua Manurung - IT Fresh Graduate, QA Engineer, dan Web Developer."
+      content="Portfolio Manase Josua Manurung - Full Stack Web Developer, D3 Teknik Informatika, dan Junior Web Programmer (BNSP)."
     />
-    <title>Manase Josua | QA & IT Professional</title>
+    <title>Manase Josua | Full Stack Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link
@@ -19,77 +21,137 @@
     <link rel="stylesheet" href="assets/css/style.css" />
   </head>
   <body>
+    <!-- Reading Progress Bar -->
+    <div id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Navigation -->
     <nav id="navbar">
       <div class="nav-container">
-        <a href="#" class="logo"></a>
-        <ul class="nav-links">
-          <li><a href="#" class="Logo">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <li>
-            <button id="theme-toggle" aria-label="Toggle Dark Mode">
+        <a href="#hero" class="logo" aria-label="Manase Josua Home">
+          <span class="logo-initial">M</span>anase<span class="logo-dot">.</span>
+        </a>
+
+        <div class="nav-actions">
+          <ul class="nav-links" id="nav-links">
+            <li><a href="#hero" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+            <li class="desktop-theme-item">
+              <button
+                id="theme-toggle"
+                class="theme-btn"
+                aria-label="Toggle Dark Mode"
+                title="Ganti Tema Terang / Gelap"
+              >
+                <i class="fas fa-moon"></i>
+              </button>
+            </li>
+          </ul>
+
+          <!-- Mobile Controls (Always visible on mobile/tablet) -->
+          <div class="mobile-controls">
+            <button
+              id="theme-toggle-mobile"
+              class="theme-btn"
+              aria-label="Toggle Dark Mode"
+              title="Ganti Tema Terang / Gelap"
+            >
               <i class="fas fa-moon"></i>
             </button>
-          </li>
-        </ul>
-        <div class="hamburger">
-          <i class="fas fa-bars"></i>
+            <button
+              type="button"
+              class="hamburger"
+              id="hamburger-btn"
+              aria-label="Buka Menu Navigasi"
+              aria-expanded="false"
+              aria-controls="nav-links"
+            >
+              <span class="bar"></span>
+              <span class="bar"></span>
+              <span class="bar"></span>
+            </button>
+          </div>
         </div>
       </div>
     </nav>
 
+    <!-- Hero Section -->
     <section id="hero" class="hero section-reveal">
-      <div class="hero-content">
-        <h1>Halo, Saya <span class="highlight">Manase Josua Manurung</span></h1>
-        <h2>Warehouse & Logistics Specialist | IT Graduate</h2>
-        <p>
-          Seorang profesional dengan rekam jejak nyata di bidang operasional
-          logistik dan gudang manufaktur elektronik, sekaligus lulusan D3 Teknik
-          Informatika. Memiliki keahlian kuat dalam manajemen inventaris,
-          kepatuhan SOP, akurasi data stok, serta literasi teknologi tingkat
-          lanjut. Saya membuka peluang seluas-luasnya untuk berkontribusi secara
-          maksimal di bidang
-          <strong
-            >Staff Warehouse, Administrasi Logistik, IT Support, maupun QA
-            Testing</strong
-          >.
-        </p>
-        <div class="hero-buttons">
-          <a
-            href="https://drive.google.com/file/d/1MCe6eFW8Q_KpMxWEIotAX797HqXxYFRx/view?usp=sharing"
-            class="btn btn-primary"
-            target="_blank"
-            ><i class="fas fa-folder-open"></i> View My CV</a
-          >
-          <a
-            href="https://github.com/Manase-20"
-            class="btn btn-outline"
-            target="_blank"
-            ><i class="fab fa-github"></i> GitHub</a
-          >
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span> Open for Full Stack Developer Internship
+          </div>
+          <h1>Halo, Saya <span class="highlight">Manase Josua Manurung</span></h1>
+          <h2 class="hero-subtitle">
+            <span id="typing-role">Full Stack Web Developer</span>
+            <span class="cursor" aria-hidden="true">|</span>
+          </h2>
+          <p>
+            Lulusan <strong>D3 Teknik Informatika</strong> Politeknik Negeri Batam
+            dan tersertifikasi <strong>Junior Web Programmer (BNSP)</strong> dengan
+            pengalaman membangun aplikasi web <em>end-to-end</em> (Laravel, PHP,
+            JavaScript, MySQL). Didukung rekam jejak kerja di lingkungan industri
+            manufaktur yang membentuk kedisiplinan tinggi terhadap akurasi data,
+            logika sistem, dan kepatuhan standar operasional.
+          </p>
+          <div class="hero-buttons">
+            <a
+              href="https://drive.google.com/file/d/1MCe6eFW8Q_KpMxWEIotAX797HqXxYFRx/view?usp=sharing"
+              class="btn btn-primary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fas fa-folder-open"></i> View My CV
+            </a>
+            <a
+              href="https://github.com/Manase-20"
+              class="btn btn-outline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">5+</span>
+              <span class="stat-label">Web &amp; Mobile Projects</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">BNSP</span>
+              <span class="stat-label">Certified Programmer</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">3.38</span>
+              <span class="stat-label">GPA (Informatics)</span>
+            </div>
+          </div>
         </div>
-      </div>
-      <div class="hero-image">
-        <img src="assets/img/manase.png" alt="Manase Josua" />
+
+        <div class="hero-image">
+          <div class="image-ring">
+            <img
+              src="assets/img/manase.png"
+              alt="Foto Profil Manase Josua Manurung"
+              loading="eager"
+            />
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- About Section -->
-   <section id="about" class="about bg-light section-reveal">
+    <section id="about" class="about bg-light section-reveal">
       <div class="container">
         <h2 class="section-title">About Me</h2>
-        <div
-          class="about-content"
-          style="
-            max-width: 850px;
-            margin: 0 auto;
-            text-align: center;
-            line-height: 1.8;
-          "
-        >
+        <div class="about-card">
           <p>
             Saya adalah lulusan <strong>D3 Teknik Informatika</strong> dari
             Politeknik Negeri Batam dengan sertifikasi kompetensi
@@ -101,7 +163,7 @@
             perancangan logika server (<em>backend</em>), hingga pengelolaan
             basis data relasional (SQL).
           </p>
-          <p style="margin-top: 15px">
+          <p>
             Selain latar belakang teknis di bidang pemrograman dan database,
             pengalaman kerja saya sebelumnya di lingkungan industri manufaktur
             membentuk pola pikir yang terstruktur, teliti terhadap integritas
@@ -113,8 +175,9 @@
         </div>
       </div>
     </section>
+
     <!-- Experience Section -->
-  <section id="experience" class="experience section-reveal">
+    <section id="experience" class="experience section-reveal">
       <div class="container">
         <h2 class="section-title">Experience</h2>
         <div class="timeline">
@@ -122,27 +185,23 @@
           <div class="timeline-item">
             <div class="timeline-icon"><i class="fas fa-warehouse"></i></div>
             <div class="timeline-content">
-              <a
-                href="https://drive.google.com/file/d/1jpw2iqa6ZSkH1aHWXivBcxAlXBF4KNI9/view?usp=sharing"
-                target="_blank"
-                class="experience-gdrive-link"
-              >
-                <h3>
-                  Warehouse &amp; Operations Staff
-                  <i class="fas fa-external-link-alt"></i>
-                </h3>
-                <h4>PT Simatelex Manufactory Batam</h4>
-              </a>
-              <p
-                style="
-                  color: #64748b;
-                  font-size: 0.9rem;
-                  margin-bottom: 10px;
-                  font-weight: 600;
-                "
-              >
-                Juli 2026 - Oktober 2026
-              </p>
+              <div class="timeline-header">
+                <a
+                  href="https://drive.google.com/file/d/1jpw2iqa6ZSkH1aHWXivBcxAlXBF4KNI9/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="experience-gdrive-link"
+                >
+                  <h3>
+                    Warehouse &amp; Operations Staff
+                    <i class="fas fa-external-link-alt"></i>
+                  </h3>
+                  <h4>PT Simatelex Manufactory Batam</h4>
+                </a>
+                <span class="timeline-date">
+                  <i class="far fa-calendar-alt"></i> Juli 2026 - Oktober 2026
+                </span>
+              </div>
               <p>
                 Mengelola alur operasional penerimaan material, penyimpanan
                 terstruktur, serta penyiapan pesanan <em>outbound</em> secara
@@ -150,7 +209,7 @@
                 dengan catatan sistem serta berkoordinasi lintas shift untuk
                 menjaga kelancaran target operasional harian.
               </p>
-              <div class="tech-stack" style="margin-top: 15px">
+              <div class="tech-stack">
                 <span>Operational Data</span>
                 <span>Inventory Control</span>
                 <span>SOP Compliance</span>
@@ -160,30 +219,26 @@
           </div>
 
           <!-- Experience 2: Menonjolkan Pengalaman IT & Web Development -->
-          <div class="timeline-item">
+          <div class="timeline-item featured-exp">
             <div class="timeline-icon"><i class="fas fa-laptop-code"></i></div>
             <div class="timeline-content">
-              <a
-                href="https://drive.google.com/file/d/1aI8G63CqZAQIwwkBKrdeMf645j15h8Ni/view?usp=sharing"
-                target="_blank"
-                class="experience-gdrive-link"
-              >
-                <h3>
-                  Web Developer (Project-Based Learning &amp; BNSP Certified)
-                  <i class="fas fa-external-link-alt"></i>
-                </h3>
-                <h4>Politeknik Negeri Batam</h4>
-              </a>
-              <p
-                style="
-                  color: #64748b;
-                  font-size: 0.9rem;
-                  margin-bottom: 10px;
-                  font-weight: 600;
-                "
-              >
-                2023 - 2026
-              </p>
+              <div class="timeline-header">
+                <a
+                  href="https://drive.google.com/file/d/1aI8G63CqZAQIwwkBKrdeMf645j15h8Ni/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="experience-gdrive-link"
+                >
+                  <h3>
+                    Web Developer (Project-Based Learning &amp; BNSP Certified)
+                    <i class="fas fa-external-link-alt"></i>
+                  </h3>
+                  <h4>Politeknik Negeri Batam</h4>
+                </a>
+                <span class="timeline-date">
+                  <i class="far fa-calendar-alt"></i> 2023 - 2026
+                </span>
+              </div>
               <p>
                 Mengembangkan aplikasi berbasis web secara <em>end-to-end</em>
                 dalam kurikulum <em>Project-Based Learning</em> (termasuk
@@ -193,7 +248,7 @@
                 relasional, serta tersertifikasi nasional sebagai
                 <strong>Junior Web Programmer (BNSP)</strong>.
               </p>
-              <div class="tech-stack" style="margin-top: 15px">
+              <div class="tech-stack">
                 <span>Full Stack Web</span>
                 <span>HTML/CSS/JavaScript</span>
                 <span>PHP / Laravel</span>
@@ -204,30 +259,26 @@
           </div>
 
           <!-- Experience 3: Magang DTS Database -->
-          <div class="timeline-item">
+          <div class="timeline-item featured-exp">
             <div class="timeline-icon"><i class="fas fa-database"></i></div>
             <div class="timeline-content">
-              <a
-                href="https://drive.google.com/file/d/1Gw-agiNouhok37Qgh4tQze9D3zuupRPX/view?usp=drive_link"
-                target="_blank"
-                class="experience-gdrive-link"
-              >
-                <h3>
-                  Magang Database (Internship)
-                  <i class="fas fa-external-link-alt"></i>
-                </h3>
-                <h4>Digital Talent Scholarship</h4>
-              </a>
-              <p
-                style="
-                  color: #64748b;
-                  font-size: 0.9rem;
-                  margin-bottom: 10px;
-                  font-weight: 600;
-                "
-              >
-                Februari 2023 - Juni 2023
-              </p>
+              <div class="timeline-header">
+                <a
+                  href="https://drive.google.com/file/d/1Gw-agiNouhok37Qgh4tQze9D3zuupRPX/view?usp=drive_link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="experience-gdrive-link"
+                >
+                  <h3>
+                    Magang Database (Internship)
+                    <i class="fas fa-external-link-alt"></i>
+                  </h3>
+                  <h4>Digital Talent Scholarship</h4>
+                </a>
+                <span class="timeline-date">
+                  <i class="far fa-calendar-alt"></i> Februari 2023 - Juni 2023
+                </span>
+              </div>
               <p>
                 Merancang dan mengimplementasikan skema basis data relasional
                 menggunakan SQL dan Oracle Academy. Berfokus pada normalisasi
@@ -235,7 +286,7 @@
                 query terstruktur untuk mendukung pengelolaan data aplikasi yang
                 efisien dan akurat.
               </p>
-              <div class="tech-stack" style="margin-top: 15px">
+              <div class="tech-stack">
                 <span>SQL</span>
                 <span>Relational Database</span>
                 <span>Oracle Academy</span>
@@ -248,27 +299,23 @@
           <div class="timeline-item">
             <div class="timeline-icon"><i class="fas fa-box"></i></div>
             <div class="timeline-content">
-              <a
-                href="https://drive.google.com/file/d/1VgmIKMGVpGVz3MuE4-j3pMXomYNmMM8R/view?usp=sharing"
-                target="_blank"
-                class="experience-gdrive-link"
-              >
-                <h3>
-                  Logistics &amp; Production Operator (Senior Operator C)
-                  <i class="fas fa-external-link-alt"></i>
-                </h3>
-                <h4>PT Panasonic Industrial Devices Batam</h4>
-              </a>
-              <p
-                style="
-                  color: #64748b;
-                  font-size: 0.9rem;
-                  margin-bottom: 10px;
-                  font-weight: 600;
-                "
-              >
-                Mei 2022 - Mei 2025
-              </p>
+              <div class="timeline-header">
+                <a
+                  href="https://drive.google.com/file/d/1VgmIKMGVpGVz3MuE4-j3pMXomYNmMM8R/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="experience-gdrive-link"
+                >
+                  <h3>
+                    Logistics &amp; Production Operator (Senior Operator C)
+                    <i class="fas fa-external-link-alt"></i>
+                  </h3>
+                  <h4>PT Panasonic Industrial Devices Batam</h4>
+                </a>
+                <span class="timeline-date">
+                  <i class="far fa-calendar-alt"></i> Mei 2022 - Mei 2025
+                </span>
+              </div>
               <p>
                 Mengelola dan memverifikasi data pergerakan logistik harian
                 pada sistem WMS/ERP dengan tingkat akurasi tinggi, serta
@@ -279,7 +326,7 @@
                 ketelitian dan konsistensi dalam menjaga kualitas tanpa cacat
                 (<em>zero defect</em>).
               </p>
-              <div class="tech-stack" style="margin-top: 15px">
+              <div class="tech-stack">
                 <span>WMS / ERP System</span>
                 <span>Data Verification</span>
                 <span>SOP Compliance</span>
@@ -292,34 +339,30 @@
           <div class="timeline-item">
             <div class="timeline-icon"><i class="fas fa-file-invoice"></i></div>
             <div class="timeline-content">
-              <a
-                href="https://drive.google.com/file/d/1Gg3Pq-PF33kPhXyoz13CL3q3IywgGL9P/view?usp=sharing"
-                target="_blank"
-                class="experience-gdrive-link"
-              >
-                <h3>
-                  Magang Logistik (Internship)
-                  <i class="fas fa-external-link-alt"></i>
-                </h3>
-                <h4>PT Panasonic Industrial Devices Batam</h4>
-              </a>
-              <p
-                style="
-                  color: #64748b;
-                  font-size: 0.9rem;
-                  margin-bottom: 10px;
-                  font-weight: 600;
-                "
-              >
-                Agustus 2024 - Desember 2024
-              </p>
+              <div class="timeline-header">
+                <a
+                  href="https://drive.google.com/file/d/1Gg3Pq-PF33kPhXyoz13CL3q3IywgGL9P/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="experience-gdrive-link"
+                >
+                  <h3>
+                    Magang Logistik (Internship)
+                    <i class="fas fa-external-link-alt"></i>
+                  </h3>
+                  <h4>PT Panasonic Industrial Devices Batam</h4>
+                </a>
+                <span class="timeline-date">
+                  <i class="far fa-calendar-alt"></i> Agustus 2024 - Desember 2024
+                </span>
+              </div>
               <p>
                 Menyusun rencana pengiriman barang harian berbasis data sistem,
                 memverifikasi kelengkapan dokumen operasional, serta menata
                 ulang sistem pengarsipan digital dan fisik untuk mempercepat
                 penelusuran data saat audit.
               </p>
-              <div class="tech-stack" style="margin-top: 15px">
+              <div class="tech-stack">
                 <span>Delivery Planning</span>
                 <span>Digital Archiving</span>
                 <span>Cross-Team Coordination</span>
@@ -331,33 +374,29 @@
           <div class="timeline-item">
             <div class="timeline-icon"><i class="fas fa-cogs"></i></div>
             <div class="timeline-content">
-              <a
-                href="https://drive.google.com/file/d/1_LLy4U9yQxKfWHK1JmU85Jf7HJcqoYPg/view?usp=sharing"
-                target="_blank"
-                class="experience-gdrive-link"
-              >
-                <h3>
-                  Production Operator <i class="fas fa-external-link-alt"></i>
-                </h3>
-                <h4>PT Shimano Batam</h4>
-              </a>
-              <p
-                style="
-                  color: #64748b;
-                  font-size: 0.9rem;
-                  margin-bottom: 10px;
-                  font-weight: 600;
-                "
-              >
-                November 2018 - November 2020
-              </p>
+              <div class="timeline-header">
+                <a
+                  href="https://drive.google.com/file/d/1_LLy4U9yQxKfWHK1JmU85Jf7HJcqoYPg/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="experience-gdrive-link"
+                >
+                  <h3>
+                    Production Operator <i class="fas fa-external-link-alt"></i>
+                  </h3>
+                  <h4>PT Shimano Batam</h4>
+                </a>
+                <span class="timeline-date">
+                  <i class="far fa-calendar-alt"></i> November 2018 - November 2020
+                </span>
+              </div>
               <p>
                 Bertanggung jawab atas efisiensi jalur perakitan dan secara
                 konsisten mencapai target produksi harian. Menerapkan pengawasan
                 kualitas produk akhir yang ketat dan memastikan kepatuhan
                 terhadap standar keselamatan kerja di lingkungan produksi.
               </p>
-              <div class="tech-stack" style="margin-top: 15px">
+              <div class="tech-stack">
                 <span>Quality Control</span>
                 <span>Target-Oriented</span>
                 <span>Workplace Safety</span>
@@ -368,37 +407,54 @@
       </div>
     </section>
 
-    ```
     <!-- Skills Section -->
     <section id="skills" class="skills bg-light section-reveal">
       <div class="container">
         <h2 class="section-title">Technical Skills</h2>
         <div class="skills-grid">
-          <!-- Card 1: Warehouse & Logistics -->
+          <!-- Card 1: Full Stack Web Development (Prioritized) -->
           <div class="skill-card">
             <div class="skill-header">
               <div class="skill-icon-wrapper">
-                <i class="fas fa-warehouse"></i>
+                <i class="fas fa-code"></i>
               </div>
-              <h3>Warehouse & Logistics</h3>
+              <h3>Full Stack Web Development</h3>
             </div>
             <div class="skill-badges">
-              <span>Inventory Management</span>
-              <span>SOP Compliance</span>
-              <span>Stock Control</span>
-              <span>Delivery Planning</span>
-              <span>Quality Control (CTQ)</span>
-              <span>Document Filing</span>
+              <span>HTML5 &amp; CSS3</span>
+              <span>JavaScript (ES6+)</span>
+              <span>PHP</span>
+              <span>Laravel Framework</span>
+              <span>REST API &amp; AJAX</span>
+              <span>Bootstrap</span>
             </div>
           </div>
 
-          <!-- Card 2: Software Testing -->
+          <!-- Card 2: Database & Development Tools -->
+          <div class="skill-card">
+            <div class="skill-header">
+              <div class="skill-icon-wrapper">
+                <i class="fas fa-database"></i>
+              </div>
+              <h3>Database &amp; Dev Tools</h3>
+            </div>
+            <div class="skill-badges">
+              <span>MySQL / SQL</span>
+              <span>Oracle Academy</span>
+              <span>Relational Schema</span>
+              <span>Git &amp; GitHub</span>
+              <span>VS Code &amp; XAMPP</span>
+              <span>Firebase Firestore</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Software Testing & QA -->
           <div class="skill-card">
             <div class="skill-header">
               <div class="skill-icon-wrapper">
                 <i class="fas fa-bug"></i>
               </div>
-              <h3>Software Testing</h3>
+              <h3>Software Testing &amp; QA</h3>
             </div>
             <div class="skill-badges">
               <span>Manual Testing</span>
@@ -406,52 +462,52 @@
               <span>Appium</span>
               <span>Selenium</span>
               <span>Test Case Design</span>
+              <span>Form &amp; API Validation</span>
             </div>
           </div>
 
-          <!-- Card 3: Web Development -->
+          <!-- Card 4: Warehouse & Operational Systems -->
           <div class="skill-card">
             <div class="skill-header">
               <div class="skill-icon-wrapper">
-                <i class="fas fa-code"></i>
+                <i class="fas fa-warehouse"></i>
               </div>
-              <h3>Web Development</h3>
+              <h3>Operational &amp; WMS Systems</h3>
             </div>
             <div class="skill-badges">
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>JavaScript</span>
-              <span>PHP</span>
-              <span>Laravel Framework</span>
-            </div>
-          </div>
-
-          <!-- Card 4: Tools & IT Support -->
-          <div class="skill-card">
-            <div class="skill-header">
-              <div class="skill-icon-wrapper">
-                <i class="fas fa-database"></i>
-              </div>
-              <h3>Tools & IT Support</h3>
-            </div>
-            <div class="skill-badges">
-              <span>MySQL / SQL</span>
-              <span>Oracle Academy</span>
-              <span>Git / GitHub</span>
-              <span>Microsoft Office</span>
-              <span>IT Technical Support</span>
+              <span>WMS / ERP Operation</span>
+              <span>Inventory Management</span>
+              <span>SOP Compliance</span>
+              <span>Data Reconciliation</span>
+              <span>Quality Control (CTQ)</span>
+              <span>Microsoft Excel</span>
             </div>
           </div>
         </div>
       </div>
     </section>
+
     <!-- Projects Section -->
     <section id="projects" class="projects section-reveal">
       <div class="container">
         <h2 class="section-title">Featured Projects</h2>
+
+        <!-- Interactive Category Filter -->
+        <div class="project-filters" role="group" aria-label="Filter Kategori Proyek">
+          <button type="button" class="filter-btn active" data-filter="all">
+            All Projects (5)
+          </button>
+          <button type="button" class="filter-btn" data-filter="laravel">
+            Laravel Full Stack
+          </button>
+          <button type="button" class="filter-btn" data-filter="web-mobile">
+            Web &amp; Mobile App
+          </button>
+        </div>
+
         <div class="project-grid">
           <!-- Project 1: Sistem Pengajuan Cuti Karyawan -->
-          <div class="project-card">
+          <article class="project-card" data-category="laravel">
             <div class="project-content">
               <div class="project-header">
                 <h3>Sistem Pengajuan Cuti Karyawan</h3>
@@ -470,14 +526,17 @@
                 <a
                   href="https://github.com/Manase-20/pengajuan-cuti-dan-izin-laravel"
                   target="_blank"
-                  ><i class="fab fa-github"></i> Source Code</a
+                  rel="noopener noreferrer"
                 >
+                  <i class="fab fa-github"></i> Source Code
+                  <i class="fas fa-arrow-up-right-from-square link-arrow"></i>
+                </a>
               </div>
             </div>
-          </div>
+          </article>
 
           <!-- Project 2: Website CoX Teknik Mesin -->
-          <div class="project-card">
+          <article class="project-card" data-category="laravel">
             <div class="project-content">
               <div class="project-header">
                 <h3>Website CoX Teknik Mesin</h3>
@@ -496,14 +555,17 @@
                 <a
                   href="https://github.com/Manase-20/Website-CoX-Teknik-Mesin"
                   target="_blank"
-                  ><i class="fab fa-github"></i> Source Code</a
+                  rel="noopener noreferrer"
                 >
+                  <i class="fab fa-github"></i> Source Code
+                  <i class="fas fa-arrow-up-right-from-square link-arrow"></i>
+                </a>
               </div>
             </div>
-          </div>
+          </article>
 
           <!-- Project 3: Website Startup Tax Digital -->
-          <div class="project-card">
+          <article class="project-card" data-category="laravel">
             <div class="project-content">
               <div class="project-header">
                 <h3>Website Startup Tax Digital</h3>
@@ -522,14 +584,17 @@
                 <a
                   href="https://github.com/Manase-20/Membangun-Wesbite-Startup-Tax-Digital"
                   target="_blank"
-                  ><i class="fab fa-github"></i> Source Code</a
+                  rel="noopener noreferrer"
                 >
+                  <i class="fab fa-github"></i> Source Code
+                  <i class="fas fa-arrow-up-right-from-square link-arrow"></i>
+                </a>
               </div>
             </div>
-          </div>
+          </article>
 
           <!-- Project 4: Guide Me - Aplikasi Panduan Wisata -->
-          <div class="project-card">
+          <article class="project-card" data-category="web-mobile">
             <div class="project-content">
               <div class="project-header">
                 <h3>Guide Me - Wisata Batam</h3>
@@ -545,15 +610,20 @@
                 ><span>Firebase Firestore</span><span>Midtrans API</span>
               </div>
               <div class="project-links">
-                <a href="https://github.com/Manase-20/guideme" target="_blank"
-                  ><i class="fab fa-github"></i> Source Code</a
+                <a
+                  href="https://github.com/Manase-20/guideme"
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
+                  <i class="fab fa-github"></i> Source Code
+                  <i class="fas fa-arrow-up-right-from-square link-arrow"></i>
+                </a>
               </div>
             </div>
-          </div>
+          </article>
 
           <!-- Project 5: Aplikasi Katalog Produk - Logistik -->
-          <div class="project-card">
+          <article class="project-card" data-category="web-mobile">
             <div class="project-content">
               <div class="project-header">
                 <h3>Katalog Produk Logistik</h3>
@@ -571,30 +641,63 @@
                 <a
                   href="https://github.com/Manase-20/Aplikasi-Katalog-Produk--Web"
                   target="_blank"
-                  ><i class="fab fa-github"></i> Source Code</a
+                  rel="noopener noreferrer"
                 >
+                  <i class="fab fa-github"></i> Source Code
+                  <i class="fas fa-arrow-up-right-from-square link-arrow"></i>
+                </a>
               </div>
             </div>
-          </div>
+          </article>
         </div>
       </div>
     </section>
+
+    <!-- Contact Section -->
     <section id="contact" class="contact bg-light section-reveal">
       <div class="container">
         <h2 class="section-title">Get In Touch</h2>
-        <p style="text-align: center; margin-bottom: 2rem">
-          Tertarik untuk bekerja sama atau memiliki posisi yang relevan? Jangan
-          ragu untuk menghubungi saya.
+        <p class="section-subtitle">
+          Tertarik untuk berdiskusi mengenai posisi <strong>Full Stack Developer</strong>
+          atau kolaborasi proyek? Jangan ragu untuk menghubungi saya.
         </p>
         <div class="contact-wrapper">
           <div class="contact-info">
-            <p><i class="fas fa-envelope"></i> mjosuamanurung@gmail.com</p>
-            <p><i class="fab fa-whatsapp"></i> +62 812-6967-6425</p>
-            <p>
-              <i class="fab fa-linkedin"></i>
-              https://www.linkedin.com/in/manase-josua/
-            </p>
+            <a href="mailto:mjosuamanurung@gmail.com" class="contact-card-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="contact-label">Email</span>
+                <p>mjosuamanurung@gmail.com</p>
+              </div>
+            </a>
+
+            <a
+              href="https://wa.me/6281269676425"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-card-item"
+            >
+              <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+              <div>
+                <span class="contact-label">WhatsApp</span>
+                <p>+62 812-6967-6425</p>
+              </div>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/manase-josua/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-card-item"
+            >
+              <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <p>linkedin.com/in/manase-josua</p>
+              </div>
+            </a>
           </div>
+
           <form name="contact-form" class="contact-form">
             <input type="text" name="name" placeholder="Nama Anda" required />
             <input
@@ -612,14 +715,28 @@
             <button type="submit" class="btn btn-primary btn-send">
               Kirim Pesan <i class="fas fa-paper-plane"></i>
             </button>
-            <div class="form-alert d-none">Pesan berhasil dikirim!</div>
+            <div class="form-alert d-none" role="status">
+              Pesan berhasil dikirim! Terima kasih telah menghubungi saya.
+            </div>
           </form>
         </div>
       </div>
     </section>
 
+    <!-- Back to Top Button -->
+    <button
+      type="button"
+      id="back-to-top"
+      aria-label="Kembali ke atas"
+      title="Kembali ke atas"
+    >
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
     <footer>
-      <p>&copy; 2025 Manase Josua Manurung. Built with HTML, CSS, & JS.</p>
+      <div class="container">
+        <p>&copy; 2026 Manase Josua Manurung. Built with HTML, CSS, &amp; JS.</p>
+      </div>
     </footer>
 
     <script src="assets/js/script.js"></script>
